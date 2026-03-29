@@ -220,6 +220,4 @@ http://localhost:5000/uploads/<filename>
 
 ---
 
-## 📄 License
 
-MIT © ParthKing-123
